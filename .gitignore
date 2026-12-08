@@ -1,0 +1,5 @@
+# Qt build outputs
+build/
+*.pro.user
+*.exe
+*.o
